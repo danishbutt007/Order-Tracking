@@ -1,0 +1,746 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E81AC27D2F55632D0088E896 /* FirebaseAI in Frameworks */ = {isa = PBXBuildFile; productRef = E81AC27C2F55632D0088E896 /* FirebaseAI */; };
+		E81AC27F2F55632D0088E896 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = E81AC27E2F55632D0088E896 /* FirebaseAnalytics */; };
+		E81AC2812F55632D0088E896 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = E81AC2802F55632D0088E896 /* FirebaseAppCheck */; };
+		E81AC2832F55632D0088E896 /* FirebaseAppDistribution-Beta in Frameworks */ = {isa = PBXBuildFile; productRef = E81AC2822F55632D0088E896 /* FirebaseAppDistribution-Beta */; };
+		E81AC2852F55632D0088E896 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = E81AC2842F55632D0088E896 /* FirebaseAuth */; };
+		E81AC2872F55632D0088E896 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = E81AC2862F55632D0088E896 /* FirebaseCrashlytics */; };
+		E81AC2892F55632D0088E896 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = E81AC2882F55632D0088E896 /* FirebaseDatabase */; };
+		E81AC28B2F55632D0088E896 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = E81AC28A2F55632D0088E896 /* FirebaseFirestore */; };
+		E81AC28D2F55632D0088E896 /* FirebaseInAppMessaging-Beta in Frameworks */ = {isa = PBXBuildFile; productRef = E81AC28C2F55632D0088E896 /* FirebaseInAppMessaging-Beta */; };
+		E81AC28F2F55632D0088E896 /* FirebaseInstallations in Frameworks */ = {isa = PBXBuildFile; productRef = E81AC28E2F55632D0088E896 /* FirebaseInstallations */; };
+		E81AC2912F55632D0088E896 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = E81AC2902F55632D0088E896 /* FirebaseMessaging */; };
+		E81AC2932F55632D0088E896 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = E81AC2922F55632D0088E896 /* FirebaseStorage */; };
+		E81AC2A72F55690D0088E896 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = E81AC2A62F55690D0088E896 /* GoogleService-Info.plist */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E81AC2512F5560970088E896 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E81AC23B2F5560960088E896 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E81AC2422F5560960088E896;
+			remoteInfo = "Order Tracking";
+		};
+		E81AC25B2F5560970088E896 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E81AC23B2F5560960088E896 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E81AC2422F5560960088E896;
+			remoteInfo = "Order Tracking";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		E81AC2432F5560960088E896 /* Order Tracking.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Order Tracking.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E81AC2502F5560970088E896 /* Order TrackingTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Order TrackingTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E81AC25A2F5560970088E896 /* Order TrackingUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Order TrackingUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E81AC2A62F55690D0088E896 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		E81AC2452F5560960088E896 /* Order Tracking */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Order Tracking";
+			sourceTree = "<group>";
+		};
+		E81AC2532F5560970088E896 /* Order TrackingTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Order TrackingTests";
+			sourceTree = "<group>";
+		};
+		E81AC25D2F5560970088E896 /* Order TrackingUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Order TrackingUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E81AC2402F5560960088E896 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E81AC27F2F55632D0088E896 /* FirebaseAnalytics in Frameworks */,
+				E81AC2852F55632D0088E896 /* FirebaseAuth in Frameworks */,
+				E81AC28D2F55632D0088E896 /* FirebaseInAppMessaging-Beta in Frameworks */,
+				E81AC2812F55632D0088E896 /* FirebaseAppCheck in Frameworks */,
+				E81AC2872F55632D0088E896 /* FirebaseCrashlytics in Frameworks */,
+				E81AC2932F55632D0088E896 /* FirebaseStorage in Frameworks */,
+				E81AC27D2F55632D0088E896 /* FirebaseAI in Frameworks */,
+				E81AC28B2F55632D0088E896 /* FirebaseFirestore in Frameworks */,
+				E81AC2892F55632D0088E896 /* FirebaseDatabase in Frameworks */,
+				E81AC2832F55632D0088E896 /* FirebaseAppDistribution-Beta in Frameworks */,
+				E81AC2912F55632D0088E896 /* FirebaseMessaging in Frameworks */,
+				E81AC28F2F55632D0088E896 /* FirebaseInstallations in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E81AC24D2F5560970088E896 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E81AC2572F5560970088E896 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E81AC23A2F5560960088E896 = {
+			isa = PBXGroup;
+			children = (
+				E81AC2452F5560960088E896 /* Order Tracking */,
+				E81AC2532F5560970088E896 /* Order TrackingTests */,
+				E81AC25D2F5560970088E896 /* Order TrackingUITests */,
+				E81AC2442F5560960088E896 /* Products */,
+				E81AC2A62F55690D0088E896 /* GoogleService-Info.plist */,
+			);
+			sourceTree = "<group>";
+		};
+		E81AC2442F5560960088E896 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E81AC2432F5560960088E896 /* Order Tracking.app */,
+				E81AC2502F5560970088E896 /* Order TrackingTests.xctest */,
+				E81AC25A2F5560970088E896 /* Order TrackingUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E81AC2422F5560960088E896 /* Order Tracking */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E81AC2642F5560970088E896 /* Build configuration list for PBXNativeTarget "Order Tracking" */;
+			buildPhases = (
+				E81AC23F2F5560960088E896 /* Sources */,
+				E81AC2402F5560960088E896 /* Frameworks */,
+				E81AC2412F5560960088E896 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E81AC2452F5560960088E896 /* Order Tracking */,
+			);
+			name = "Order Tracking";
+			packageProductDependencies = (
+				E81AC27C2F55632D0088E896 /* FirebaseAI */,
+				E81AC27E2F55632D0088E896 /* FirebaseAnalytics */,
+				E81AC2802F55632D0088E896 /* FirebaseAppCheck */,
+				E81AC2822F55632D0088E896 /* FirebaseAppDistribution-Beta */,
+				E81AC2842F55632D0088E896 /* FirebaseAuth */,
+				E81AC2862F55632D0088E896 /* FirebaseCrashlytics */,
+				E81AC2882F55632D0088E896 /* FirebaseDatabase */,
+				E81AC28A2F55632D0088E896 /* FirebaseFirestore */,
+				E81AC28C2F55632D0088E896 /* FirebaseInAppMessaging-Beta */,
+				E81AC28E2F55632D0088E896 /* FirebaseInstallations */,
+				E81AC2902F55632D0088E896 /* FirebaseMessaging */,
+				E81AC2922F55632D0088E896 /* FirebaseStorage */,
+			);
+			productName = "Order Tracking";
+			productReference = E81AC2432F5560960088E896 /* Order Tracking.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E81AC24F2F5560970088E896 /* Order TrackingTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E81AC2672F5560970088E896 /* Build configuration list for PBXNativeTarget "Order TrackingTests" */;
+			buildPhases = (
+				E81AC24C2F5560970088E896 /* Sources */,
+				E81AC24D2F5560970088E896 /* Frameworks */,
+				E81AC24E2F5560970088E896 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E81AC2522F5560970088E896 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E81AC2532F5560970088E896 /* Order TrackingTests */,
+			);
+			name = "Order TrackingTests";
+			packageProductDependencies = (
+			);
+			productName = "Order TrackingTests";
+			productReference = E81AC2502F5560970088E896 /* Order TrackingTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E81AC2592F5560970088E896 /* Order TrackingUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E81AC26A2F5560970088E896 /* Build configuration list for PBXNativeTarget "Order TrackingUITests" */;
+			buildPhases = (
+				E81AC2562F5560970088E896 /* Sources */,
+				E81AC2572F5560970088E896 /* Frameworks */,
+				E81AC2582F5560970088E896 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E81AC25C2F5560970088E896 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E81AC25D2F5560970088E896 /* Order TrackingUITests */,
+			);
+			name = "Order TrackingUITests";
+			packageProductDependencies = (
+			);
+			productName = "Order TrackingUITests";
+			productReference = E81AC25A2F5560970088E896 /* Order TrackingUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E81AC23B2F5560960088E896 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					E81AC2422F5560960088E896 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					E81AC24F2F5560970088E896 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = E81AC2422F5560960088E896;
+					};
+					E81AC2592F5560970088E896 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = E81AC2422F5560960088E896;
+					};
+				};
+			};
+			buildConfigurationList = E81AC23E2F5560960088E896 /* Build configuration list for PBXProject "Order Tracking" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E81AC23A2F5560960088E896;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E81AC27B2F55632D0088E896 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E81AC2442F5560960088E896 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E81AC2422F5560960088E896 /* Order Tracking */,
+				E81AC24F2F5560970088E896 /* Order TrackingTests */,
+				E81AC2592F5560970088E896 /* Order TrackingUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E81AC2412F5560960088E896 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E81AC2A72F55690D0088E896 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E81AC24E2F5560970088E896 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E81AC2582F5560970088E896 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E81AC23F2F5560960088E896 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E81AC24C2F5560970088E896 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E81AC2562F5560970088E896 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E81AC2522F5560970088E896 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E81AC2422F5560960088E896 /* Order Tracking */;
+			targetProxy = E81AC2512F5560970088E896 /* PBXContainerItemProxy */;
+		};
+		E81AC25C2F5560970088E896 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E81AC2422F5560960088E896 /* Order Tracking */;
+			targetProxy = E81AC25B2F5560970088E896 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E81AC2622F5560970088E896 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9W7Z9NM3Z9;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E81AC2632F5560970088E896 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9W7Z9NM3Z9;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		E81AC2652F5560970088E896 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9W7Z9NM3Z9;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Order Tracking";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.food-and-drink";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.app.Order-Tracking";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		E81AC2662F5560970088E896 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9W7Z9NM3Z9;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Order Tracking";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.food-and-drink";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.app.Order-Tracking";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		E81AC2682F5560970088E896 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9W7Z9NM3Z9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.app.Order-TrackingTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Order Tracking.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Order Tracking";
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		E81AC2692F5560970088E896 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9W7Z9NM3Z9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.app.Order-TrackingTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Order Tracking.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Order Tracking";
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		E81AC26B2F5560970088E896 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9W7Z9NM3Z9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.app.Order-TrackingUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = "Order Tracking";
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		E81AC26C2F5560970088E896 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9W7Z9NM3Z9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.app.Order-TrackingUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = "Order Tracking";
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E81AC23E2F5560960088E896 /* Build configuration list for PBXProject "Order Tracking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E81AC2622F5560970088E896 /* Debug */,
+				E81AC2632F5560970088E896 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E81AC2642F5560970088E896 /* Build configuration list for PBXNativeTarget "Order Tracking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E81AC2652F5560970088E896 /* Debug */,
+				E81AC2662F5560970088E896 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E81AC2672F5560970088E896 /* Build configuration list for PBXNativeTarget "Order TrackingTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E81AC2682F5560970088E896 /* Debug */,
+				E81AC2692F5560970088E896 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E81AC26A2F5560970088E896 /* Build configuration list for PBXNativeTarget "Order TrackingUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E81AC26B2F5560970088E896 /* Debug */,
+				E81AC26C2F5560970088E896 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E81AC27B2F55632D0088E896 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.10.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E81AC27C2F55632D0088E896 /* FirebaseAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E81AC27B2F55632D0088E896 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAI;
+		};
+		E81AC27E2F55632D0088E896 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E81AC27B2F55632D0088E896 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		E81AC2802F55632D0088E896 /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E81AC27B2F55632D0088E896 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		E81AC2822F55632D0088E896 /* FirebaseAppDistribution-Beta */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E81AC27B2F55632D0088E896 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseAppDistribution-Beta";
+		};
+		E81AC2842F55632D0088E896 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E81AC27B2F55632D0088E896 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		E81AC2862F55632D0088E896 /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E81AC27B2F55632D0088E896 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		E81AC2882F55632D0088E896 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E81AC27B2F55632D0088E896 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		E81AC28A2F55632D0088E896 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E81AC27B2F55632D0088E896 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		E81AC28C2F55632D0088E896 /* FirebaseInAppMessaging-Beta */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E81AC27B2F55632D0088E896 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseInAppMessaging-Beta";
+		};
+		E81AC28E2F55632D0088E896 /* FirebaseInstallations */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E81AC27B2F55632D0088E896 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseInstallations;
+		};
+		E81AC2902F55632D0088E896 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E81AC27B2F55632D0088E896 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		E81AC2922F55632D0088E896 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E81AC27B2F55632D0088E896 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E81AC23B2F5560960088E896 /* Project object */;
+}
